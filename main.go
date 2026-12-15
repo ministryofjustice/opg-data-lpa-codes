@@ -99,7 +99,7 @@ func main() {
 
 		response, err := eventbridge.NewFromConfig(cfg).PutEvents(ctx, &eventbridge.PutEventsInput{
 			Entries: []types.PutEventsRequestEntry{{
-				Source:       aws.String("opg.poas.use"),
+				Source:       aws.String("opg.poas.codes"),
 				DetailType:   aws.String("activation-key-used"),
 				Detail:       aws.String(string(detail)),
 				EventBusName: aws.String(busName),
